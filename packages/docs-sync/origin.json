@@ -1,11 +1,11 @@
 {
-  "dshVersion": "0.1.6-alpha.1",
-  "gitTag": "dsh-v0.1.6-alpha.1",
-  "gitCommit": "0a15e36e7f82b6ed45af6fa9759f29b40dcd965d",
+  "dshVersion": "0.3.0-alpha.1",
+  "gitTag": "dsh-v0.3.0-alpha.1",
+  "gitCommit": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90",
   "npmPackage": "@deepseek-ai/dsh",
-  "npmIntegrity": "sha512-i6rIfIF2FEAINJY9TnihdFFuE1CfD/Htjcb7sqpYWujLrfkxwsFp8shyvAUz+Aj2yU28N0zd/HSxMaOnbRhoBw==",
-  "npmTarball": "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.1.6-alpha.1.tgz",
-  "docsHash": "6e65435e65af939c98f89421d3c0907434b7b08be11517a49f4ea4f4b62a34a3",
-  "syncedAt": "2026-09-15T14:32:58.226Z",
+  "npmIntegrity": "sha512-qP2c/OmG7lcDSorLEEegSpOmoHqdGMRdhjAV72BeW32e8u5hI2dHiO2Hy6L2SahTsvVT4QK6x9vmWruiUmj97g==",
+  "npmTarball": "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.3.0-alpha.1.tgz",
+  "docsHash": "21a315fdafed51f16235517a91144ac1efd37ee42a6758ba31d6653d469eabaf",
+  "syncedAt": "2026-12-11T18:54:35.298Z",
   "clientVersion": "0.1.6"
 }
